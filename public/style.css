@@ -1,0 +1,20 @@
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.draggablePoint {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    cursor: grab;
+    user-select: none;
+}
+
+.draggablePoint:active {
+    cursor: grabbing;
+}
